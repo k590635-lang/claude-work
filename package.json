@@ -8,5 +8,12 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:47630/git/k590635-lang/claude-work"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
